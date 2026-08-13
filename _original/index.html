@@ -1,0 +1,300 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Customized Workout Generator</title>
+
+    <link rel="stylesheet" href="style.css">
+
+    <!-- Font Awesome Icons -->
+    <link rel="stylesheet"
+        href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+
+</head>
+
+<body>
+
+    <!-- Navigation -->
+
+    <nav>
+
+        <div class="logo">
+
+            <i class="fa-solid fa-dumbbell"></i>
+
+            Customized Workout Generator
+
+        </div>
+
+    </nav>
+
+    <!-- Hero Section -->
+
+    <section class="hero">
+
+        <div class="hero-text">
+
+            <h1>Build Your Perfect Workout Plan</h1>
+
+            <p>
+
+                Enter your details and receive a workout routine based on
+                your fitness level, goal, available equipment, and preferred workout style.
+
+            </p>
+
+        </div>
+
+        <div class="hero-image">
+
+            <img src="images/hero.jpg" alt="Workout">
+
+        </div>
+
+    </section>
+
+    <!-- Main Container -->
+
+    <div class="container">
+
+        <!-- Personal Information -->
+
+        <div class="card">
+
+            <h2>
+
+                <i class="fa-solid fa-user"></i>
+
+                Personal Information
+
+            </h2>
+
+            <div class="form-grid">
+
+                <div class="input-box">
+
+                    <label>Name</label>
+
+                    <input type="text" id="name" placeholder="Enter your name">
+
+                </div>
+
+                <div class="input-box">
+
+                    <label>Age</label>
+
+                    <input type="number" id="age" placeholder="Enter age">
+
+                </div>
+
+                <div class="input-box">
+
+                    <label>Gender</label>
+
+                    <select id="gender">
+
+                        <option>Male</option>
+
+                        <option>Female</option>
+
+                        <option>Other</option>
+
+                    </select>
+
+                </div>
+
+                <div class="input-box">
+
+                    <label>Height (cm)</label>
+
+                    <input type="number" id="height" placeholder="Height">
+
+                </div>
+
+                <div class="input-box">
+
+                    <label>Weight (kg)</label>
+
+                    <input type="number" id="weight" placeholder="Weight">
+
+                </div>
+
+                <div class="input-box">
+
+                    <label>Fitness Level</label>
+
+                    <select id="level">
+
+                        <option>Beginner</option>
+
+                        <option>Intermediate</option>
+
+                        <option>Advanced</option>
+
+                    </select>
+
+                </div>
+
+            </div>
+
+        </div>
+
+        <!-- Workout Preferences -->
+
+        <div class="card">
+
+            <h2>
+
+                <i class="fa-solid fa-fire"></i>
+
+                Workout Preferences
+
+            </h2>
+
+            <div class="form-grid">
+
+                <div class="input-box">
+
+                    <label>Fitness Goal</label>
+
+                    <select id="goal">
+
+                        <option>Weight Loss</option>
+
+                        <option>Muscle Gain</option>
+
+                        <option>Strength</option>
+
+                        <option>Endurance</option>
+
+                        <option>Flexibility</option>
+
+                    </select>
+
+                </div>
+
+                <div class="input-box">
+
+                    <label>Available Equipment</label>
+
+                    <select id="equipment">
+
+                        <option>None</option>
+
+                        <option>Dumbbells</option>
+
+                        <option>Resistance Bands</option>
+
+                        <option>Kettlebell</option>
+
+                        <option>Gym Equipment</option>
+
+                    </select>
+
+                </div>
+
+                <div class="input-box">
+
+                    <label>Workout Type</label>
+
+                    <select id="type">
+
+                        <option>Cardio</option>
+
+                        <option>Strength</option>
+
+                        <option>HIIT</option>
+
+                        <option>Yoga</option>
+
+                        <option>Full Body</option>
+
+                    </select>
+
+                </div>
+
+                <div class="input-box">
+
+                    <label>Workout Duration</label>
+
+                    <select id="duration">
+
+                        <option>15 Minutes</option>
+
+                        <option>30 Minutes</option>
+
+                        <option>45 Minutes</option>
+
+                        <option>60 Minutes</option>
+
+                    </select>
+
+                </div>
+
+            </div>
+
+        </div>
+
+        <!-- Buttons -->
+
+        <div class="button-area">
+
+            <button onclick="generateWorkout()">
+
+                <i class="fa-solid fa-bolt"></i>
+
+                Generate Workout
+
+            </button>
+
+            <button type="reset" class="reset">
+
+                <i class="fa-solid fa-rotate-right"></i>
+
+                Reset
+
+            </button>
+
+        </div>
+
+        <!-- Result -->
+
+        <div class="card">
+
+            <h2>
+
+                <i class="fa-solid fa-heart-pulse"></i>
+
+                Your Personalized Workout
+
+            </h2>
+
+            <div id="result">
+
+                <p>
+
+                    Fill the details above and click
+                    <b>Generate Workout</b>
+
+                </p>
+
+            </div>
+
+        </div>
+
+    </div>
+
+    <footer>
+
+        Developed by Srusti & Rakshitha ❤️
+
+    </footer>
+
+    <script src="script.js"></script>
+
+</body>
+
+</html>
